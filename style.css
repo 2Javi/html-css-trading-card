@@ -1,21 +1,30 @@
 /* add your CSS here */
 .card-container {
-
+    display: flex;
+    flex-wrap: wrap;
+    border-style: groove;
+    width: 350px;
 }
 
 .card-title {
-
+    margin: 2%;
 }
 
 .card-image {
-
+    width: 300px;
+    height: 190px;
+    margin: 2%;
 }
 
 .bottom-content {
-
+    border-style: groove;
+    padding: 2%;
+    word-wrap: break-word;
 }
 
 
 .stats-list {
-
+    list-style: none;
+    text-align: left;
+    padding: 0%;
 }
